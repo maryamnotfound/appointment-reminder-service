@@ -64,8 +64,6 @@ def add_appointment(data, name, date, time, email):
     data["next_id"] += 1
     return appointment
 
-    # Checks each appointment for a matching ID.
-
 def remove_appointment(data, appointment_id):
     """Remove an appointment by ID. Return it, or None if the ID is not found."""
     for index, appointment in enumerate(data["appointments"]):

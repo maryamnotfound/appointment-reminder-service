@@ -51,7 +51,7 @@ def validate(name, date, time, email):
 
 
 def add_appointment(data, name, date, time, email):
-    """Add an appointment to the data and return it."""
+    """Add an appointment."""
     name, date, time, email = validate(name, date, time, email)
     appointment = {
         "id": data["next_id"],

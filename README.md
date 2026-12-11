@@ -51,7 +51,7 @@ python generate_samples.py --force
 
 ## Demo
 
-Demo video: _add your link here_
+Demo video:  https://drive.google.com/file/d/19KbozhNYTJmnWsd2uPwhGFj848SU0MOP/view?usp=sharing
 
 ## Design notes
 

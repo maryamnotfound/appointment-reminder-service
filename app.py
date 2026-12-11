@@ -63,9 +63,6 @@ def add_appointment(data, name, date, time, email):
     data["appointments"].append(appointment)
     data["next_id"] += 1
     return appointment
-    
-    
-    return appointment
 
     # Checks each appointment for a matching ID.
 

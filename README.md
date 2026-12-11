@@ -40,14 +40,14 @@ python generate_samples.py --force
 
 ## Test checklist
 
-- [-] `list` shows a table of appointments, earliest first
-- [-] `add` with valid details prints a confirmation and the entry appears in `list`
-- [-] `remove <id>` prints a confirmation and the entry disappears from `list`
-- [-] `remove 999` shows an error
-- [-] `add` with the date `2026-02-30` is rejected
-- [-] `add` with the time `25:00` is rejected
-- [-] `add` with the email `abc` is rejected
-- [-] A new appointment never reuses a removed ID
+- [x] `list` shows a table of appointments, earliest first
+- [x] `add` with valid details prints a confirmation and the entry appears in `list`
+- [x] `remove <id>` prints a confirmation and the entry disappears from `list`
+- [x] `remove 999` shows an error
+- [x] `add` with the date `2026-02-30` is rejected
+- [x] `add` with the time `25:00` is rejected
+- [x] `add` with the email `abc` is rejected
+- [x] A new appointment never reuses a removed ID
 
 ## Demo
 
